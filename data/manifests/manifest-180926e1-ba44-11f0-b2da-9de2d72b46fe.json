@@ -1,0 +1,51 @@
+{
+    "version": "0.0.113",
+    "plot_id": "180926e1-ba44-11f0-b2da-9de2d72b46fe",
+    "output_directory": "C:/Users/Riyadh/Pictures/Projet/pixplot_output",
+    "layouts": {
+        "umap": {
+            "variants": [
+                {
+                    "n_neighbors": 20,
+                    "min_dist": 0.08,
+                    "layout": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\layouts\\umap-180926e1-ba44-11f0-b2da-9de2d72b46fe.json",
+                    "jittered": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\layouts\\umap-jittered-180926e1-ba44-11f0-b2da-9de2d72b46fe.json"
+                }
+            ]
+        },
+        "alphabetic": {
+            "layout": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\layouts\\grid-180926e1-ba44-11f0-b2da-9de2d72b46fe.json"
+        },
+        "grid": {
+            "layout": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\layouts\\rasterfairy-180926e1-ba44-11f0-b2da-9de2d72b46fe.json"
+        },
+        "categorical": false,
+        "date": false,
+        "geographic": null,
+        "custom": null
+    },
+    "initial_layout": "umap",
+    "point_sizes": {
+        "min": 0,
+        "grid": 0.023255813953488372,
+        "max": 0.027906976744186046,
+        "scatter": 0.004651162790697674,
+        "initial": 0.004651162790697674,
+        "categorical": 0.013953488372093023,
+        "geographic": 0.0005813953488372093
+    },
+    "imagelist": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\imagelists\\imagelist-180926e1-ba44-11f0-b2da-9de2d72b46fe.json",
+    "atlas_dir": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\atlases\\180926e1-ba44-11f0-b2da-9de2d72b46fe",
+    "metadata": false,
+    "default_hotspots": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\hotspots\\hotspot-180926e1-ba44-11f0-b2da-9de2d72b46fe.json",
+    "custom_hotspots": "C:/Users/Riyadh/Pictures/Projet/pixplot_output\\data\\hotspots\\user_hotspots.json",
+    "gzipped": false,
+    "config": {
+        "sizes": {
+            "atlas": 2048,
+            "cell": 80,
+            "lod": 128
+        }
+    },
+    "creation_date": "05-November-2025-13:43:15"
+}
